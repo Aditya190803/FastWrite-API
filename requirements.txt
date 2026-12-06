@@ -1,5 +1,9 @@
-fastapi[all]
-uvicorn
-requests
-pydantic
-FastWrite
+fastapi[all]==0.165.1
+uvicorn==0.55.0
+requests==2.34.2
+pydantic==2.14.4
+FastWrite==1.2.1
+# LLM SDKs pulled in (unpinned) by FastWrite; pinned to match the FastWrite repo
+groq==1.7.0
+google-genai==3.7.0
+openai==3.63.0
