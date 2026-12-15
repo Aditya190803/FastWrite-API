@@ -1,5 +1,8 @@
 # Deploy FastAPI on Render
 
+> [!NOTE]
+> **This project is archived.** It got a final update in December 2026 and is no longer maintained. The code stays here, read-only, for reference.
+
 Use this repo as a template to deploy a Python [FastAPI](https://fastapi.tiangolo.com) service on Render.
 
 See https://render.com/docs/deploy-fastapi or follow the steps below:
